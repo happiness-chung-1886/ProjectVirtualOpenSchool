@@ -1223,6 +1223,17 @@
       "language": "English",
       "videoId": "pVDCjMS5vtQ",
       "type": "Lecture"
+    },
+    {
+      "id": "lecture-list-110",
+      "title": "Advances in Dementia Imaging: PET in the Era of Anti-Amyloid Therapies (January 2027)",
+      "provider": "Society of Nuclear Medicine and Molecular Imaging",
+      "instructor": "Ken Herrmann, MD, Matthias Brendel, MD, Valentina Garibotto, MD, PhD, and Renaud La Joie, PhD",
+      "category": ["Nuclear Medicine", "Medicine"],
+      "contentCategory": ["Academic Course", "Research Summary", "Future Vision"],
+      "language": "English",
+      "videoId": "oSaUZVgYpEQ",
+      "type": "Lecture"
     }
   ]
 }
